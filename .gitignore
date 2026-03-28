@@ -1,0 +1,45 @@
+# Compiled object files
+
+*.o
+*.obj
+*.pch
+*.idb
+*.pdb
+
+# Executables / binaries
+
+*.exe
+*.out
+*.app
+*.lib
+*.dll
+*.so
+
+# Backup files
+
+*~
+*.swp
+*.swo
+
+# Logs
+
+*.log
+
+# IDE / editor folders (Visual Studio)
+
+*.sln
+*.vcxproj*
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.ncb
+*.aps
+
+# Build folders
+
+Debug/
+Release/
+Build/
+x64/
+x86/
